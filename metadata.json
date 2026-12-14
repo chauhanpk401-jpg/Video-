@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Creator",
+  "description": "Professional AI Video Maker Android application with text-to-video, AI story generator, automatic scene generator, AI voice generator, and project manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
